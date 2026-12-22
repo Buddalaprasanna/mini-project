@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <cache-path
+        name="exports_cache"
+        path="exports/" />
+    <cache-path
+        name="camera_cache"
+        path="camera/" />
+    <files-path
+        name="student_thumbs"
+        path="student_thumbs/" />
+    <files-path
+        name="backups"
+        path="backups/" />
+</paths>
